@@ -4,7 +4,7 @@ A browser-based **16×16 DOM-grid pixel art studio** built with pure Vanilla HTM
 
 ## Screenshots
 
-> Note: The screenshots below are generated UI previews bundled in `screenshots/` for repository documentation.
+>Note: The screenshots below are generated UI previews.<
 
 ### Studio Overview
 # Studio Overview<img width="1200" height="760" alt="studio-overview" src="https://github.com/user-attachments/assets/13d5e91d-ab85-4b24-aa07-13864e25f81a" />
