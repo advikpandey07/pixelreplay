@@ -6,16 +6,16 @@ A browser-based **16×16 DOM-grid pixel art studio** built with pure Vanilla HTM
 
 >Note: The screenshots below are generated UI previews.
 
-### Studio Overview
-# Studio Overview<img width="1200" height="760" alt="studio-overview" src="https://github.com/user-attachments/assets/13d5e91d-ab85-4b24-aa07-13864e25f81a" />
+## Studio Overview
+<img width="1200" height="760" alt="studio-overview" src="https://github.com/user-attachments/assets/13d5e91d-ab85-4b24-aa07-13864e25f81a" />
 
 
-### Time-Lapse Replay Mode (2x)
-# Time-Lapse Replay Mode<img width="1200" height="760" alt="replay-mode" src="https://github.com/user-attachments/assets/f846d183-d25d-4488-953f-87709afe1487" />
+## Time-Lapse Replay Mode (2x)
+<img width="1200" height="760" alt="replay-mode" src="https://github.com/user-attachments/assets/f846d183-d25d-4488-953f-87709afe1487" />
 
 
-### Flood Fill / Bucket Preview
-# Flood Fill Preview<img width="1200" height="760" alt="color-bucket-export" src="https://github.com/user-attachments/assets/d90a4b6e-06e0-4b58-bdea-8b020e331917" />
+## Flood Fill / Bucket Preview
+<img width="1200" height="760" alt="color-bucket-export" src="https://github.com/user-attachments/assets/d90a4b6e-06e0-4b58-bdea-8b020e331917" />
 
 
 ## Features
