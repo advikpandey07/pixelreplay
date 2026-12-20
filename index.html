@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PixelReplay — 16×16 Pixel Art Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge" aria-hidden="true"></span>
+      <div>
+        <h1>PixelReplay</h1>
+        <p class="subtitle">16×16 DOM Pixel Art Studio &amp; Time-Lapse Replay</p>
+      </div>
+    </div>
+    <div class="status-pill" id="statusText">Ready</div>
+  </header>
+
+  <main class="studio">
+    <aside class="panel tools-panel" aria-label="Tools and History">
+      <section class="group">
+        <h2>Tools</h2>
+        <div class="tool-grid">
+          <button type="button" class="tool-btn active" data-tool="brush" id="toolBrush" title="Brush (B)">Brush</button>
+          <button type="button" class="tool-btn" data-tool="eraser" id="toolEraser" title="Eraser (E)">Eraser</button>
+          <button type="button" class="tool-btn" data-tool="bucket" id="toolBucket" title="Paint Bucket (G)">Bucket</button>
+          <button type="button" class="tool-btn" id="toggleGridBtn" aria-pressed="true">Grid: On</button>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Color</h2>
+        <div class="picker-row">
+          <label for="colorPicker">Custom</label>
+          <input type="color" id="colorPicker" value="#38bdf8" />
+        </div>
+        <div class="palette" id="palette" role="group" aria-label="Color Palette"></div>
+      </section>
+
+      <section class="group">
+        <h2>History</h2>
+        <div class="row-2">
+          <button type="button" id="undoBtn" disabled title="Undo (Ctrl+Z)">Undo</button>
+          <button type="button" id="redoBtn" disabled title="Redo (Ctrl+Y)">Redo</button>
+        </div>
+        <div class="meta-row">
+          <span>Strokes: <strong id="undoCount">0</strong></span>
+          <span>Redo: <strong id="redoCount">0</strong></span>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Actions</h2>
+        <button type="button" id="exportBtn" class="accent-btn">Export PNG (512×512)</button>
+        <button type="button" id="clearBtn" class="danger-btn">Clear Board</button>
+      </section>
+    </aside>
+
+    <section class="canvas-stage" aria-label="16 by 16 Pixel Grid">
+      <div class="grid-frame">
+        <div id="grid" class="grid show-grid" role="grid" aria-label="16×16 Pixel Canvas"></div>
+      </div>
+
+      <section class="replay-bar" aria-label="Time-Lapse Replay Controls">
+        <div class="replay-controls">
+          <button type="button" id="replayBtn" class="primary-btn">Replay</button>
+          <button type="button" id="stopReplayBtn" disabled>Stop</button>
+          <div class="speed-group" role="group" aria-label="Replay Speed">
+            <button type="button" class="speed-btn active" data-speed="1">1x</button>
+            <button type="button" class="speed-btn" data-speed="2">2x</button>
+            <button type="button" class="speed-btn" data-speed="4">4x</button>
+          </div>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-track">
+            <div class="progress-fill" id="replayProgress"></div>
+          </div>
+          <span class="progress-label" id="replayLabel">0 / 0</span>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
